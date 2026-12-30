@@ -75,4 +75,9 @@ All dimensions are parameters at the top of the script. Output goes to `stl/` an
   cross-checked against [LekhaLug/flatpack2-he-2000-psu](https://github.com/LekhaLug/flatpack2-he-2000-psu)
 - XT60PW size: [Amass datasheet](https://static.chipdip.ru/lib/583/DOC047583448.pdf)
 
+## License
+Copyright (c) 2026 [ismal](https://github.com/ismal). Licensed under
+[Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (see [LICENSE](LICENSE)):
+reuse and modify it, including commercially, as long as you give credit and share changes under the same license.
+
 Not affiliated with Eltek, Delta or Amass. Designed with the help of Claude Code.
